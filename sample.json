@@ -1,0 +1,71 @@
+{
+  "props": [
+    {
+      "id": "L-01",
+      "name": "Lantern"
+    },
+    {
+      "id": "C-03",
+      "name": "Mantel clock"
+    }
+  ],
+  "scenes": [
+    {
+      "act": 1,
+      "scene": "Finale",
+      "startMinute": 15,
+      "endMinute": 22,
+      "calls": [
+        {
+          "prop": "L-01",
+          "location": "Stage left",
+          "reset": "Return to shelf A."
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "scene": "Discovery",
+      "startMinute": 0,
+      "endMinute": 12,
+      "calls": [
+        {
+          "prop": "L-01",
+          "location": "Stage left",
+          "reset": "Close the shade."
+        },
+        {
+          "prop": "C-03",
+          "location": "Mantel",
+          "reset": "Set hands to noon."
+        }
+      ]
+    },
+    {
+      "act": 1,
+      "scene": "Transition",
+      "startMinute": 10,
+      "endMinute": 15,
+      "calls": [
+        {
+          "prop": "L-01",
+          "location": "Fly rail",
+          "reset": "Hang on hook 2."
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "scene": "Entr'acte",
+      "startMinute": 7,
+      "endMinute": 12,
+      "calls": [
+        {
+          "prop": "L-01",
+          "location": "Upstage",
+          "reset": "Return to shelf A."
+        }
+      ]
+    }
+  ]
+}

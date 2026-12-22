@@ -29,3 +29,9 @@ ends without an overlap. Reset text appears beside its call in the report.
 
 After building, run `python check.py` with Python 3.11 or newer.
 The checks cover the sample, edge cases, and invalid inputs.
+
+## Report field `conflictingProps`
+
+Sorted unique prop IDs needed in different locations at overlapping times.
+
+Every JSON object must have unique field names, including nested records.
